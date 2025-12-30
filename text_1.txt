@@ -1,0 +1,3 @@
+Hello world
+Git tracks the changes that we make .
+No changes have been made

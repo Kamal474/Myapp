@@ -1,3 +1,2 @@
 Hello world
-Git tracks the changes that we make .
-No changes have been made
+We use git to track codes

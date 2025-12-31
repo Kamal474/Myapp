@@ -1,1 +1,2 @@
-Today is day 2 of GIT
+Today is day 2 of GIT 
+We are learning the pending topics.
